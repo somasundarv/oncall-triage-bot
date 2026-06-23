@@ -1,0 +1,20 @@
+services:
+  - name: payment-provider
+    owner: payments-team
+    criticality: tier1
+    depends_on: []
+
+  - name: checkout-service
+    owner: payments-team
+    criticality: tier1
+    depends_on: ["payment-provider"]
+
+  - name: user-profile-service
+    owner: identity-team
+    criticality: tier1
+    depends_on: []
+
+  - name: recommendation-engine
+    owner: ml-platform-team
+    criticality: tier2
+    depends_on: ["user-profile-service"]

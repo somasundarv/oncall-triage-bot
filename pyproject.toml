@@ -1,0 +1,25 @@
+[project]
+name = "oncall-triage-bot"
+version = "0.1.0"
+description = "Cluster a batch of PagerDuty-style alerts into incident digests, identify the likely root-cause service, and route to its owning team."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "pyyaml>=6.0",
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.scripts]
+oncall-triage-bot = "oncall_triage_bot.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.4"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
