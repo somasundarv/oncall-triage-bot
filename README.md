@@ -1,5 +1,7 @@
 # oncall-triage-bot
 
+![CI](https://github.com/somasundarv/oncall-triage-bot/actions/workflows/ci.yml/badge.svg)
+
 Collapses a noisy batch of alerts into a handful of incident digests, each
 pointing at the likely root-cause service and the team that owns it. Built
 around the classic on-call problem: one root cause (a degraded payment
